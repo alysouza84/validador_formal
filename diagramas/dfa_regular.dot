@@ -1,4 +1,4 @@
-// DFA — CPF formato ddd.ddd.ddd-dd
+// DFA — CPF em formato ddd.ddd.ddd-dd
 digraph dfa_cpf {
 	graph [bgcolor=white fontname=Helvetica rankdir=LR]
 	node [fontname=Helvetica fontsize=11]
