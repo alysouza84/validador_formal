@@ -4,7 +4,7 @@
 **Professor:** Dr. José Jairo de S. e Silva — Universidade Positivo  
 **Integrantes:** Alysson Souza, Matheus Urban e Vinícius Madeira  
 **Tema:** Validador de cadastro, fórmulas e integridade (Tema 1)
-
+Link vídeo Youtube: https://youtu.be/usxU2T0XtVQ
 ---
 
 ## Descrição
